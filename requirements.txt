@@ -1,0 +1,27 @@
+# ──────────────────────────────────────────────────────────────
+#  EMOTION LENS — Dependencias
+#  Instalar con:  pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────
+
+# Detección y análisis de emociones faciales
+deepface==0.0.93
+
+# Visión por computadora (bounding boxes, conversión de color)
+opencv-python==4.10.0.84
+
+# Manipulación de imágenes para Tkinter
+Pillow==10.4.0
+
+# Backend de deep learning (requerido por DeepFace)
+# Usa tf-keras para compatibilidad con TensorFlow >= 2.16
+tensorflow==2.17.0
+tf-keras==2.17.0
+
+# Álgebra lineal y arrays (transitividad de DeepFace)
+numpy==1.26.4
+
+# Descarga de modelos pre-entrenados de DeepFace
+gdown==5.2.0
+
+# Detección de rostros adicional (backend alternativo)
+retina-face==0.0.17
